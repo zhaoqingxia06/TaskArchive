@@ -3678,6 +3678,51 @@
      "attachments": []
     }
    ]
+  },
+  {
+   "id": "session_ef29387a0ea4ad1c3729f4ff82454939",
+   "messages": [
+    {
+     "id": "msg_mx4vv8xl_5cff7b05-f744-4f8a-8ddf-47d7521fef9e",
+     "role": "user",
+     "text": "我的电脑里好多重复 无用的文件，请帮我找出来  如果删除无影响直接删除，剩下的按等级告诉我，我来决定如何处理",
+     "sent_at": "2026-12-02T00:00:17+08:00",
+     "attachments": []
+    },
+    {
+     "id": "msg_mx5g9h0m_00efc348-a0e5-4b93-a30f-bded507d53c5",
+     "role": "user",
+     "text": "L1-4 清除",
+     "sent_at": "2026-12-02T09:31:13+08:00",
+     "attachments": []
+    },
+    {
+     "id": "msg_mx5garlw_2153df61-e344-4eb3-a042-0698af8d053a",
+     "role": "user",
+     "text": "L1-7   L1-8 删除",
+     "sent_at": "2026-12-02T09:32:14+08:00",
+     "attachments": []
+    },
+    {
+     "id": "msg_mx5gecj7_8314b1ac-e49b-4aa4-a0c5-b4f2e4f88f01",
+     "role": "user",
+     "text": "• C:\\Users\\[已脱敏]\\Videos\\Captures\\ChatGPT - Google Chrome 2026-10-21 17-30-27.mp4（325.4 MB，占 C 盘）",
+     "sent_at": "2026-12-02T09:35:01+08:00",
+     "attachments": []
+    }
+   ]
+  },
+  {
+   "id": "session_07e287e90815a89bc12dce42d693d86f",
+   "messages": [
+    {
+     "id": "msg_mx5km0qz_c40d1975-2fb2-448b-843e-6ebd241677cf",
+     "role": "user",
+     "text": "帮我把bluework 卸载干净",
+     "sent_at": "2026-12-02T11:32:57+08:00",
+     "attachments": []
+    }
+   ]
   }
  ]
 }
