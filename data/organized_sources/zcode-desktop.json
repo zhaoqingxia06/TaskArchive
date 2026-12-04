@@ -3709,6 +3709,34 @@
      "text": "• C:\\Users\\[已脱敏]\\Videos\\Captures\\ChatGPT - Google Chrome 2026-10-21 17-30-27.mp4（325.4 MB，占 C 盘）",
      "sent_at": "2026-12-02T09:35:01+08:00",
      "attachments": []
+    },
+    {
+     "id": "msg_mx5nzj01_de9342ba-f59f-4d42-bce7-74d73d044f9e",
+     "role": "user",
+     "text": "L1-3 Chrome/飞书离线缓存（5.23 GB）——需要你先关闭 Chrome；L1-5 Codex 浏览器缓存与已装完的更新包（1.93 GB）——需要先退出 Codex；   L1-5 Codex 浏览器缓存与已装完的更新包（1.93 GB）——需要先退出 Codex；ZCode 内嵌浏览器缓存（724 MB）——适合你退出 ZCode 时清；L2-3；L2-4  L2-7\t跨目录重复文档与零散旧产物：  以上删除",
+     "sent_at": "2026-12-02T13:07:26+08:00",
+     "attachments": []
+    },
+    {
+     "id": "msg_mx5okxql_4c3d5300-d391-4e89-a807-01df278c8ef6",
+     "role": "user",
+     "text": "豆包沙盒缓存（808 MB） 删除",
+     "sent_at": "2026-12-02T13:24:05+08:00",
+     "attachments": []
+    },
+    {
+     "id": "msg_mx7f5uy1_2a6a40ed-3b0b-4d5e-b217-2c40313487db",
+     "role": "user",
+     "text": "再查一下电脑上有多少无用可清理的文件",
+     "sent_at": "2026-12-03T18:35:58+08:00",
+     "attachments": []
+    },
+    {
+     "id": "msg_mx7hj3wc_a7085fc2-89c6-4641-b484-ae568085db75",
+     "role": "user",
+     "text": "A2 A3 B2  • 腾讯元宝（D:\\yuanbao 174 MB + AppData 两处 166 MB，共 340 MB，8 月后未更新   删除",
+     "sent_at": "2026-12-03T19:42:15+08:00",
+     "attachments": []
     }
    ]
   },

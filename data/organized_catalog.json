@@ -6651,7 +6651,7 @@
     {
       "id": "disk-usage-analysis",
       "project_id": "p-pc-cleanup",
-      "summary": "分析电脑磁盘占用（区分系统文件、应用数据与个人文件）并分批执行清理：OEM 安装包缓存、崩溃转储、npm/Chrome 缓存、应用更新包、临时文件与回收站等；2026-11 又一轮：先分析不删，随后执行第一档安全清理（约 10.5GB）与第二档清理，继续排查 C 盘可清理项并删除剪映相关内容与 VS Code 的 ChatGPT 扩展；2026-12 全盘清理：查找重复与无用文件，无影响的直接删除、其余按等级列出由用户决策，按用户指示批量清除指定等级与条目（含浏览器录屏等），并完全卸载 bluework",
+      "summary": "分析电脑磁盘占用（区分系统文件、应用数据与个人文件）并分批执行清理：OEM 安装包缓存、崩溃转储、npm/Chrome 缓存、应用更新包、临时文件与回收站等；2026-11 又一轮：先分析不删，随后执行第一档安全清理（约 10.5GB）与第二档清理，继续排查 C 盘可清理项并删除剪映相关内容与 VS Code 的 ChatGPT 扩展；2026-12 全盘清理：查找重复与无用文件，无影响的直接删除、其余按等级列出由用户决策，按用户指示批量清除指定等级与条目（含浏览器录屏、Chrome/飞书离线缓存、Codex 浏览器缓存与更新包、豆包沙盒缓存），并完全卸载 bluework；随后再排查一轮无用文件，按用户指示删除 A2/A3/B2 级条目（含腾讯元宝等长期未更新应用）",
       "message_refs": [
         "[\"zcode\",\"sess_2853b6b5-9254-4585-85a1-87e9cb45790d\",\"msg_muklhcl7_6ac4c3b5-5a9b-4377-a0a9-293604478891\"]",
         "[\"zcode\",\"sess_2853b6b5-9254-4585-85a1-87e9cb45790d\",\"msg_mukmgk7t_b7aa67f8-4546-44d4-861b-68d3ed9eaaa2\"]",
@@ -6665,9 +6665,13 @@
         "[\"zcode\",\"session_ef29387a0ea4ad1c3729f4ff82454939\",\"msg_mx5g9h0m_00efc348-a0e5-4b93-a30f-bded507d53c5\"]",
         "[\"zcode\",\"session_ef29387a0ea4ad1c3729f4ff82454939\",\"msg_mx5garlw_2153df61-e344-4eb3-a042-0698af8d053a\"]",
         "[\"zcode\",\"session_ef29387a0ea4ad1c3729f4ff82454939\",\"msg_mx5gecj7_8314b1ac-e49b-4aa4-a0c5-b4f2e4f88f01\"]",
-        "[\"zcode\",\"session_07e287e90815a89bc12dce42d693d86f\",\"msg_mx5km0qz_c40d1975-2fb2-448b-843e-6ebd241677cf\"]"
+        "[\"zcode\",\"session_07e287e90815a89bc12dce42d693d86f\",\"msg_mx5km0qz_c40d1975-2fb2-448b-843e-6ebd241677cf\"]",
+        "[\"zcode\",\"session_ef29387a0ea4ad1c3729f4ff82454939\",\"msg_mx5nzj01_de9342ba-f59f-4d42-bce7-74d73d044f9e\"]",
+        "[\"zcode\",\"session_ef29387a0ea4ad1c3729f4ff82454939\",\"msg_mx5okxql_4c3d5300-d391-4e89-a807-01df278c8ef6\"]",
+        "[\"zcode\",\"session_ef29387a0ea4ad1c3729f4ff82454939\",\"msg_mx7f5uy1_2a6a40ed-3b0b-4d5e-b217-2c40313487db\"]",
+        "[\"zcode\",\"session_ef29387a0ea4ad1c3729f4ff82454939\",\"msg_mx7hj3wc_a7085fc2-89c6-4641-b484-ae568085db75\"]"
       ],
-      "evidence_sha256": "1053d4110485663f924fa04b16395c8cc2770cf1529bcf21a3c8fe7f0e6b132f"
+      "evidence_sha256": "81f5d5450725f1bdb26d1fb0310774a4ac31cbc2b9c611d1b0e1eb93de2e2c81"
     },
     {
       "id": "d-drive-reorganize",
