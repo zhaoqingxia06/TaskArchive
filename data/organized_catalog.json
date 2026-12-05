@@ -8062,6 +8062,38 @@
       ],
       "scheduled": false,
       "status": "unknown"
+    },
+    {
+      "id": "sound-description-demo",
+      "project_id": "p-2b7ccd7e7408",
+      "summary": "做面向听障人群的声音描述 demo：在声音识别界面下方增加可开关的声音描述功能，开启后进入相机录像模式、实时描述画面场景中的声音；配套制作手机取景框素材（1179×2096，底部录制按钮为开启状态）并合入海边视频，模拟手机正在拍摄海边的画面供剪辑演示",
+      "message_refs": [
+        "[\"zcode\",\"session_6b9d0f7d39fbb3ad2bbdef17af19417a\",\"msg_mx8o3epd_6d86651a-2a95-4577-9aee-35c32f8a8e39\"]",
+        "[\"zcode\",\"session_70fa0739288142da409d0b26e8cc6405\",\"msg_mx8rooyx_4480459e-650f-4477-80a5-98d37d1fb9af\"]",
+        "[\"zcode\",\"session_70fa0739288142da409d0b26e8cc6405\",\"msg_mx8rp5yf_232a0bc5-5ce8-4e63-a0f3-e4f7db7d184d\"]",
+        "[\"zcode\",\"session_70fa0739288142da409d0b26e8cc6405\",\"msg_mx8s3oky_8d67b9c1-8b3d-4fd1-a100-5f1ad5d80457\"]"
+      ],
+      "evidence_sha256": "92f433849b982d603e7d9e76e4daaf8a4d58c1155afb9897167dd68aecd6ba57"
+    },
+    {
+      "id": "wave-sound-particle-tool",
+      "project_id": "p-f49da5e15da4",
+      "summary": "复刻作者的海浪声粒子效果工具：支持导入一段音频并生成粒子动效，播放时粒子随声音节奏变化——深蓝底白粒子、无声时无粒子、音量最大时粒子最密（参考视频“深蓝粒子海_480.mp4”，工具链为 claude code/vscode + JavaScript/Python）",
+      "message_refs": [
+        "[\"zcode\",\"session_10e53fa06831ef3302326958e27aa5ed\",\"msg_mx8rtg47_7f327142-9ad7-45b1-aa52-49ee5fd95a59\"]",
+        "[\"zcode\",\"session_10e53fa06831ef3302326958e27aa5ed\",\"msg_mx8s76l4_6a706622-d5de-473f-b856-ba19fde9d653\"]",
+        "[\"zcode\",\"session_10e53fa06831ef3302326958e27aa5ed\",\"msg_mx8s9cac_22a56f33-f5a5-4471-9ba1-b827ef520640\"]"
+      ],
+      "evidence_sha256": "491952cc76da808d7916004a025524fbb6e96c0393c26d762215060a194402da"
+    },
+    {
+      "id": "global-workflow-memory-rule",
+      "project_id": "p-bd62a57047b8",
+      "summary": "把“复述我的需求，不清楚的跟我确认”加入 AI 的长期全局记忆，作为固定工作约定",
+      "message_refs": [
+        "[\"zcode\",\"session_37f5a48ab4a5348abe608f8395f34aef\",\"msg_mx8rpz5k_598cb757-1de5-408d-8f17-42a71d0b6d6d\"]"
+      ],
+      "evidence_sha256": "e633ce3379f4ad76817838d7c7146cb84834636ed39859dbe3054b3b9ae0aea7"
     }
   ],
   "excluded_task_ids": [
