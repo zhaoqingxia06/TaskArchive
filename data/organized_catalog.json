@@ -8046,6 +8046,22 @@
         "[\"zcode\",\"session_f9e5f149572147aa71b606b33bf99e27\",\"msg_mwxpi1nn_c4031315-2837-4110-8cc1-25ef02bde229\"]"
       ],
       "evidence_sha256": "f2235555b8de307775018ab95cd112f01ea488bcef527b0c489a61cdf36dc562"
+    },
+    {
+      "id": "req-zc-zcode-filemap",
+      "project_id": "p-bd62a57047b8",
+      "summary": "梳理 ZCode Agent 从安装到建任务、建项目在本地形成的文件体系结构",
+      "legacy_selectors": [
+        {
+          "task_id": "zcode:sess_045476ae-5857-486e-bb02-1294838ca97d",
+          "indices": [
+            0,
+            1
+          ]
+        }
+      ],
+      "scheduled": false,
+      "status": "unknown"
     }
   ],
   "excluded_task_ids": [
